@@ -26,7 +26,7 @@ await runBars({
       return orders;
     }
 
-    if (!symbols.some((s) => Math.abs(values.get(s.symbol)! / equity - 0.25) > 0.04)) return orders;
+    if (!symbols.some((s) => Math.abs(values.get(s.symbol)! / equity - 0.25) > 0.0002)) return orders;
     for (const s of symbols) {
       const value = values.get(s.symbol)!;
       const position = state.positions.get(s.symbol);
